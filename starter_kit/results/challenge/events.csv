@@ -1,0 +1,16 @@
+frame,track_id,event
+109,5,entered
+118,6,exited
+133,6,entered
+140,3,exited
+140,5,exited
+143,3,entered
+144,1,entered
+149,1,exited
+155,9,entered
+156,9,exited
+174,10,exited
+176,12,exited
+181,12,entered
+192,8,exited
+194,8,entered
